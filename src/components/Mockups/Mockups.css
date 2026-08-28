@@ -1,0 +1,170 @@
+
+.mockup-container {
+  background: var(--color-surface);
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 16/10;
+  width: 100%;
+}
+
+.mockup-header {
+  height: 40px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  background: #F9F9FB;
+}
+
+.mockup-logo {
+  width: 24px;
+  height: 24px;
+  background: var(--color-primary);
+  border-radius: 4px;
+  margin-right: auto;
+}
+
+.mockup-nav {
+  width: 120px;
+  height: 8px;
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+.mockup-body {
+  display: flex;
+  flex: 1;
+}
+
+.mockup-sidebar {
+  width: 60px;
+  border-right: 1px solid var(--color-border);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #FCFCFD;
+}
+
+.mockup-nav-item {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  background: var(--color-border);
+}
+
+.mockup-nav-item.active {
+  background: var(--color-primary-light);
+  opacity: 0.5;
+}
+
+.mockup-content {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mockup-title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mockup-title {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 14px;
+}
+
+.mockup-date {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  background: var(--color-border);
+  padding: 4px 8px;
+  border-radius: 10px;
+}
+
+.mockup-stats-row {
+  display: flex;
+  gap: 12px;
+}
+
+.mockup-stat-card {
+  flex: 1;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-icon {
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.stat-label {
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+.mockup-charts-row {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+
+.mockup-chart-main {
+  flex: 2;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.chart-bars {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bar {
+  flex: 1;
+  background: var(--color-primary);
+  opacity: 0.8;
+  border-radius: 4px 4px 0 0;
+}
+
+.bar:last-child {
+  background: var(--color-primary-dark);
+}
+
+.mockup-chart-side {
+  flex: 1;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pie-placeholder {
+  opacity: 0.5;
+}

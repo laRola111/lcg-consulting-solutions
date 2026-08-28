@@ -1,0 +1,67 @@
+
+.value-prop {
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.value-prop-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.value-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.value-desc {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  margin-bottom: 3rem;
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.benefit-item {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.benefit-number {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary-light);
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+
+.benefit-text h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.benefit-text p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 992px) {
+  .value-prop-container {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  
+  .value-visual {
+    order: 2;
+  }
+  
+  .value-content {
+    order: 1;
+  }
+}
